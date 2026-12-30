@@ -1,0 +1,1 @@
+# Numericalpatternpredictor_AI-gayatri1407
